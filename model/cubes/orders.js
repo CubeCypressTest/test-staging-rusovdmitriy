@@ -12,7 +12,7 @@ cube(`orders`, {
     UNION ALL
     select 5 as id, 600 as amount, 'shipped' status
     `,
-    // check2
+    // check22312
     pre_aggregations: {
       // Pre-Aggregations definitions go here
       // Learn more here: https://cube.dev/docs/caching/pre-aggregations/getting-started
